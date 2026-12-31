@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next"; import { MENU, SITE } from "@/lib/c/site"; import { AULAS } from "@/lib/c/aulas"; import { ATIVIDADES } from "@/lib/c/atividades"; import { LEGAL } from "@/lib/legal";
+export default function sitemap(): MetadataRoute.Sitemap { return [...MENU.map((m) => m[1]), ...AULAS.map((a) => `/aulas/${a.id}`), ...ATIVIDADES.map((a) => `/atividades/${a.id}`), "/legal", ...Object.keys(LEGAL).map((k) => `/legal/${k}`)].map((u) => ({ url: SITE.url + (u === "/" ? "" : u), lastModified: "2026-12-31" })); }

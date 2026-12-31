@@ -1,0 +1,252 @@
+[
+ {
+  "id": "pessoa1",
+  "alt": "Pessoa de camisa azul usando um notebook no colo",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Woman_working_on_a_laptop_in_a_modern_kitchen,_focusing_on_tasks.jpg",
+  "autor": "Shixart1985",
+  "w": 779,
+  "h": 1096
+ },
+ {
+  "id": "pessoa2",
+  "alt": "Pessoa de blazer branco usando um notebook no colo",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Young_woman_focuses_intently_on_her_laptop_while_seated_in_a_modern,_rustic_interior_space.jpg",
+  "autor": "Shixart1985",
+  "w": 792,
+  "h": 1280
+ },
+ {
+  "id": "pessoa3",
+  "alt": "Pessoa ao telefone diante de um notebook",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Woman_engaged_in_a_phone_conversation_while_working_on_her_laptop_at_home.jpg",
+  "autor": "Shixart1985",
+  "w": 1280,
+  "h": 1028
+ },
+ {
+  "id": "pessoa4",
+  "alt": "Pessoa de óculos sorrindo com as mãos juntas",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Older_woman_enjoying_a_video_call_at_home_while_smiling_and_expressing_gratitude.jpg",
+  "autor": "Shixart1985",
+  "w": 907,
+  "h": 851
+ },
+ {
+  "id": "idoso",
+  "alt": "Mãos de uma pessoa idosa tocando a tela de um tablet",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Tablet-PC_Parkwohnstift_05.JPG",
+  "autor": "Sigismund von Dobschütz",
+  "w": 1280,
+  "h": 901
+ },
+ {
+  "id": "teclado",
+  "alt": "Uma mão no teclado e outra no mouse",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:IMAGES-2151_22.jpg",
+  "autor": "Antony Trivet",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "maos",
+  "alt": "Mãos digitando em um notebook apoiado no colo",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Middle-aged_woman_working_on_laptop_at_home.jpg",
+  "autor": "Shixart1985",
+  "w": 1280,
+  "h": 855
+ },
+ {
+  "id": "sala",
+  "alt": "Turma usando notebooks com a ajuda de um instrutor",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Atelier_de_contribution_du_29_juin_2024_01.jpg",
+  "autor": "Oceanne Brou",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "grupo",
+  "alt": "Estudantes reunidos em volta de um notebook",
+  "lic": "Licença do Unsplash",
+  "licurl": "https://unsplash.com/license",
+  "autor": "Vitaly Gariev",
+  "pag": "https://unsplash.com/photos/diverse-group-of-students-collaborating-around-a-laptop--X4Qx4_4iMU",
+  "w": 1280,
+  "h": 720
+ },
+ {
+  "id": "jovens",
+  "alt": "Pessoas conversando em uma sala com notebooks",
+  "lic": "Licença do Unsplash",
+  "licurl": "https://unsplash.com/license",
+  "autor": "Sable Flow",
+  "pag": "https://unsplash.com/photos/people-in-sunlit-office-workspace-meeting-KHpjeuaWOec",
+  "w": 1280,
+  "h": 854
+ },
+ {
+  "id": "reuniao",
+  "alt": "Quatro pessoas conversando perto de um quadro branco",
+  "lic": "Licença do Unsplash",
+  "licurl": "https://unsplash.com/license",
+  "autor": "Austin Distel",
+  "pag": "https://unsplash.com/photos/three-men-sitting-while-using-laptops-and-watching-man-beside-whiteboard-wD1LRb9OeEo",
+  "w": 1280,
+  "h": 960
+ },
+ {
+  "id": "calculo",
+  "alt": "Pessoa anotando ao lado de uma calculadora",
+  "lic": "Licença do Unsplash",
+  "licurl": "https://unsplash.com/license",
+  "autor": "Jakub Żerdzicki",
+  "pag": "https://unsplash.com/photos/a-person-sitting-at-a-desk-with-a-calculator-and-a-notebook-LNnmSumlwO4",
+  "w": 1280,
+  "h": 854
+ },
+ {
+  "id": "mesa",
+  "alt": "Notebook, celular e caderno sobre uma mesa de madeira",
+  "lic": "Licença do Unsplash",
+  "licurl": "https://unsplash.com/license",
+  "autor": "Clay Banks",
+  "pag": "https://unsplash.com/photos/macbook-pro-beside-black-iphone-5-on-brown-wooden-table-oO6Gm16Cqcg",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "id": "planilha",
+  "alt": "Pessoa vendo uma planilha com gráficos no notebook",
+  "lic": "Licença do Unsplash",
+  "licurl": "https://unsplash.com/license",
+  "autor": "Campaign Creators",
+  "pag": "https://unsplash.com/photos/person-using-macbook-pro-pypeCEaJeZY",
+  "w": 1280,
+  "h": 926
+ },
+ {
+  "id": "celular",
+  "alt": "Pessoa adulta usando o celular com uma criança no colo",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Adult_uses_a_smartphone_beside_a_young_child_sitting_together_indoors.jpg",
+  "autor": "Shixart1985",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "palco",
+  "alt": "Pessoa apresentando em um quadro branco para colegas",
+  "lic": "Licença do Unsplash",
+  "licurl": "https://unsplash.com/license",
+  "autor": "Vitaly Gariev",
+  "pag": "https://unsplash.com/photos/man-presenting-ideas-on-whiteboard-to-colleagues-QiUWAuFleVg",
+  "w": 1280,
+  "h": 720
+ },
+ {
+  "id": "entrevista",
+  "alt": "Duas pessoas conversando diante de um quadro branco",
+  "lic": "Licença do Unsplash",
+  "licurl": "https://unsplash.com/license",
+  "autor": "ThisisEngineering",
+  "pag": "https://unsplash.com/photos/woman-in-blue-long-sleeve-shirt-wearing-black-framed-eyeglasses-hOCYuLmTTnY",
+  "w": 1280,
+  "h": 854
+ },
+ {
+  "id": "caderno",
+  "alt": "Bloco de notas ao lado de um notebook",
+  "lic": "Licença do Unsplash",
+  "licurl": "https://unsplash.com/license",
+  "autor": "Fiona Murray-deGraaff",
+  "pag": "https://unsplash.com/photos/a-notepad-sitting-on-top-of-a-laptop-computer-next-to-a-keyboard-d4EqtySGBNk",
+  "w": 1280,
+  "h": 854
+ },
+ {
+  "id": "atendimento",
+  "alt": "Pessoa escrevendo em um caderno, ao lado do notebook",
+  "lic": "Licença do Unsplash",
+  "licurl": "https://unsplash.com/license",
+  "autor": "Vadim Bozhko",
+  "pag": "https://unsplash.com/photos/person-writing-in-notebook-at-desk-lbO1iCnbTW0",
+  "w": 1280,
+  "h": 856
+ },
+ {
+  "id": "placa",
+  "alt": "Chip e trilhas de uma placa de computador",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Time_For_A_Clean(2)_(4677986257).jpg",
+  "autor": "Dwayne Madden from Berri, Australia",
+  "w": 1280,
+  "h": 936
+ },
+ {
+  "id": "servidor",
+  "alt": "Corredor de servidores em um centro de dados",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:07.16_%E7%B8%BD%E7%B5%B1%E8%A6%96%E5%AF%9F%E4%B8%AD%E5%A4%AE%E6%B0%A3%E8%B1%A1%E7%BD%B2_-_53859944231.jpg",
+  "autor": "總統府",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "cabo",
+  "alt": "Ponta de um cabo de rede azul",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Network_connector_(14017157970).jpg",
+  "autor": "Yuri Samoilov",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "antigo",
+  "alt": "Computador Macintosh de 1984 com teclado e mouse",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Macintosh_personal_computer,_LACMA,_October_2026.jpg",
+  "autor": "Superraptor123",
+  "w": 1280,
+  "h": 960
+ },
+ {
+  "id": "impressora",
+  "alt": "Impressora a laser de mesa",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Brother_HL-2240_Printer.jpg",
+  "autor": "TaurusEmerald",
+  "w": 1280,
+  "h": 1009
+ },
+ {
+  "id": "cadeado",
+  "alt": "Cadeado de latão preso a uma grade",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "pag": "https://commons.wikimedia.org/wiki/File:Names_of_two_people_in_love_on_a_padlock_locked_on_a_fence_(51044173121).jpg",
+  "autor": "Ivan Radic",
+  "w": 1280,
+  "h": 851
+ }
+]

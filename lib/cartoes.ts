@@ -1,0 +1,11 @@
+import { ATALHOS } from "./c/atalhos"; import { GLOSSARIO, semAcento } from "./c/glossario"; import { FUNCOES } from "./motor/planilha";
+export type Cartao = { id: string; frente: string; verso: string; nota?: string };
+const id = (t: string) => semAcento(t).replace(/[^a-z0-9]+/g, "-").slice(0, 34), EXT: [string, string, string][] = [[".docx", "Texto do Word", "Abre também no LibreOffice e no Google Documentos."], [".xlsx", "Planilha do Excel", "Guarda números, fórmulas e gráficos."], [".pptx", "Apresentação do PowerPoint", "Cada quadro é um slide."], [".pdf", "Documento pronto", "Aparece igual em qualquer aparelho."], [".jpg", "Foto", "Perde um pouco de qualidade para ficar leve."], [".png", "Imagem com fundo transparente", "Boa para logotipo e captura de tela."], [".mp3", "Som", "Música, podcast, áudio."], [".mp4", "Vídeo", "O formato mais aceito."], [".zip", "Pacote compactado", "Vários arquivos em um."], [".txt", "Texto puro", "Sem negrito, sem imagem."], [".csv", "Tabela em texto puro", "Qualquer planilha abre."], [".exe", "Programa do Windows", "Só abra se souber de onde veio."], [".apk", "Aplicativo do Android", "Instale pela loja oficial, não por link."]];
+export const BARALHOS: { id: string; nome: string; frase: string; cartoes: Cartao[] }[] = [
+  { id: "atalhos", nome: "Atalhos", frase: "O que cada combinação faz, no programa em português.", cartoes: ATALHOS.flatMap((g) => g.itens.map((a) => ({ id: `a-${g.id}-${id(a.f)}`, frente: a.t.join(" + "), verso: a.f, nota: a.en ? `${g.nome}. Em inglês: ${a.en.join(" + ")}` : g.nome }))) },
+  { id: "extensoes", nome: "Extensões", frase: "O final do nome diz o que é o arquivo.", cartoes: EXT.map(([a, b, c]) => ({ id: `e-${a.slice(1)}`, frente: a, verso: b, nota: c })) },
+  { id: "funcoes", nome: "Funções", frase: "As funções que a planilha do painel entende.", cartoes: Object.entries(FUNCOES).map(([a, b]) => ({ id: `f-${id(a)}`, frente: a, verso: b.para, nota: b.uso })) },
+  { id: "termos", nome: "Termos", frase: "Palavras do glossário.", cartoes: GLOSSARIO.map(([a, , c]) => ({ id: `t-${id(a)}`, frente: a, verso: c })) },
+];
+/** Caixa 0 volta hoje; as outras voltam depois de 1, 3, 7, 16 e 35 dias. */
+export const DIAS = [0, 1, 3, 7, 16, 35];

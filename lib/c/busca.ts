@@ -1,0 +1,6 @@
+import { AULAS } from "./aulas"; import { ATIVIDADES } from "./atividades"; import { TELAS } from "../telas"; import { GLOSSARIO, semAcento } from "./glossario";
+/** O que a busca do site encontra: aulas, atividades, telas do painel e palavras do glossário. */
+export const ITENS: { t: string; q: string; h: string; k: string; s: string }[] = [
+  ...AULAS.map((a) => ({ t: a.titulo, q: "Aula", h: `/aulas/${a.id}`, s: a.resumo, k: "" })), ...ATIVIDADES.map((a) => ({ t: a.titulo, q: "Atividade", h: `/atividades/${a.id}`, s: a.resumo, k: "" })), ...TELAS.map((t) => ({ t: t.nome, q: "Painel", h: t.href, s: t.texto, k: t.palavras ?? "" })), ...GLOSSARIO.map(([t, , s]) => ({ t, q: "Palavra", h: `/glossario?q=${encodeURIComponent(t)}`, s, k: "" })),
+].map((x) => ({ ...x, k: semAcento(`${x.t} ${x.k} ${x.s}`) }));
+export function procurar(q: string, n = 6) { const p = semAcento(q).split(/\s+/).filter((x) => x.length > 1); if (!p.length) return []; return ITENS.map((x) => { const t = semAcento(x.t); return { x, n: p.every((y) => x.k.includes(y)) ? p.reduce((s, y) => s + (t.startsWith(y) ? 4 : t.includes(y) ? 3 : 1), 0) + (x.q === "Aula" ? 0.5 : 0) : 0 }; }).filter((r) => r.n).sort((a, b) => b.n - a.n).slice(0, n).map((r) => r.x); }

@@ -1,0 +1,9 @@
+import Link from "next/link";
+import { ArrowUpRight, Clock, Monitor, PencilLine } from "lucide-react";
+import { AULAS, BLOCOS, type Aula } from "@/lib/c/aulas";
+import type { Atividade } from "@/lib/c/atividades";
+import { Botao, Img } from "./pecas";
+export const CartaoAula = ({ a }: { a: Aula }) => <Link href={`/aulas/${a.id}`} className="aula"><figure><Img id={a.foto} /><span className="tag">{a.bloco}</span></figure><div className="cp"><h3 className="h3">{a.titulo}</h3><p className="mt-2.5 text-[16.5px] leading-normal">{a.resumo}</p><div className="mt mt-auto"><span><i><Clock className="size-4" /></i>{a.min} min</span><span><i><PencilLine className="size-4" /></i>{a.faca.p.length} passos</span></div><div className="pe"><span>Aula {AULAS.indexOf(a) + 1} de {AULAS.length}</span><b aria-hidden>Abrir a aula</b></div></div></Link>;
+export const Pilula = ({ a }: { a: Atividade }) => <Link href={`/atividades/${a.id}`} className="pilula"><figure><Img id={a.foto} /></figure><div className="tx"><h3 className="h3">{a.titulo}</h3><p className="mt-1.5">{a.resumo}</p><p className="mini"><span><Monitor aria-hidden />{a.onde}</span><span><Clock aria-hidden />{a.min} min</span></p></div><span className="ir" aria-hidden><ArrowUpRight className="size-6" /></span></Link>;
+export const corBloco = (b: string) => BLOCOS.find((x) => x.nome === b)!.cor;
+export function Chamada({ titulo = "Quer testar o que já sabe?", texto = "Dez questões com relógio. A correção explica cada resposta.", href = "/painel/simulado", botao = "Fazer o simulado" }: { titulo?: string; texto?: string; href?: string; botao?: string }) { return <section className="dentro pb-[clamp(76px,9vw,130px)]"><div className="grid items-center gap-8 rounded-[28px] bg-[#ffe9e0] p-[clamp(30px,5vw,76px)] lg:grid-cols-[1fr_auto]"><div><h2 className="h2" data-letras>{titulo}</h2><p className="mt-4 max-w-[52ch]">{texto}</p></div><Botao href={href} cor="mata">{botao}</Botao></div></section>; }
